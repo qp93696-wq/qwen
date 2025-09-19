@@ -1,0 +1,7 @@
+.idea/
+embedding_cache/
+images/
+multimodal SFT/data/
+style SFT/data/
+RAG/data/
+style SFT/datasets/
